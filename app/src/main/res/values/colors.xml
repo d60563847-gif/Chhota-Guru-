@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="guru_cream">#FFFFF9EC</color>
+    <color name="guru_sky">#FF3B8FD9</color>
+    <color name="guru_yellow">#FFF4B942</color>
+    <color name="guru_green">#FF56B45A</color>
+    <color name="guru_coral">#FFE87C4C</color>
+    <color name="guru_lavender">#FF9B7EC4</color>
+</resources>

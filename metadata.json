@@ -1,0 +1,6 @@
+{
+  "name": "Chhota Guru",
+  "description": "Playful early-learning app for children aged 2 to 8 with Hindi and English tracing, phonics, maths, stories, coloring, and a gated Parent Corner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
